@@ -1,5 +1,4 @@
 import { React, useEffect, useState } from "react";
-import Link from "@mui/material/Link";
 import Box from "@mui/material/Box";
 import Card from "@mui/material/Card";
 import Container from "@mui/material/Container";
@@ -31,8 +30,7 @@ export default function Highlights() {
          sx={{
             pt: { xs: 4, sm: 12 },
             pb: { xs: 8, sm: 16 },
-            color: "white",
-            bgcolor: "#06090a"
+            color: "white"
          }}
       >
          <Container
@@ -50,10 +48,10 @@ export default function Highlights() {
                   textAlign: { sm: "left", md: "center" }
                }}
             >
-               <Typography component="h2" variant="h4">
+               <Typography component="h2" variant="h4" color="text.primary">
                   Recent Videos
                </Typography>
-               <Typography variant="body1" sx={{ color: "grey.400" }}>
+               <Typography variant="body1" color="text.secondary">
                   We regularly publish in-depth Goat Format strategy videos on our YouTube channel. Check out our most recent videos below!
                </Typography>
             </Box>
@@ -71,8 +69,7 @@ export default function Highlights() {
                            height: "100%",
                            border: "1px solid",
                            borderColor: "grey.800",
-                           background: "transparent",
-                           backgroundColor: "grey.900"
+                           background: "transparent"
                         }}
                      >
                         <Vid id={item.id} title={item.title} />
