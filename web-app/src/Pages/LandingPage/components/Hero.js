@@ -37,7 +37,7 @@ export default function Hero() {
                display: "flex",
                flexDirection: { xs: "column", md: "row" },
                alignItems: "center",
-               pt: { xs: 10, sm: 14 },
+               pt: { xs: 10, sm: 15 },
                pb: { xs: 4, md: 14 }
             }}
          >
@@ -80,7 +80,7 @@ export default function Hero() {
                >
                   Goat Format
                </Typography>
-               <Typography variant="body1" textAlign="center" color="text.secondary">
+               <Typography variant="subtitle2" textAlign="center" color="text.secondary">
                   Your ultimate resource to mastering Goat Format, Yu-Gi-Oh's most cherished retro format from 2005. Rules, strategy, card database,
                   tournaments, winning decklists, and matchup data.
                   <br />
