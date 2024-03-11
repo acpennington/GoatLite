@@ -5,6 +5,21 @@ import Container from "@mui/material/Container";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import Cards from "./Cards/Cards.js";
+import Link from "@mui/material/Link";
+
+const scrollToSection = (sectionId) => {
+   const sectionElement = document.getElementById(sectionId);
+   const offset = 128;
+   if (sectionElement) {
+      const targetScroll = sectionElement.offsetTop - offset;
+      sectionElement.scrollIntoView({ behavior: "smooth" });
+      window.scrollTo({
+         top: targetScroll,
+         behavior: "smooth"
+      });
+      //setOpen(false);
+   }
+};
 
 export default function Hero() {
    return (
@@ -65,9 +80,12 @@ export default function Hero() {
                >
                   Goat Format
                </Typography>
-               <Typography variant="body1" textAlign="left" color="text.secondary">
+               <Typography variant="body1" textAlign="center" color="text.secondary">
                   Your ultimate resource to mastering Goat Format, Yu-Gi-Oh's most cherished retro format from 2005. Rules, strategy, card database,
                   tournaments, winning decklists, and matchup data.
+                  <br />
+                  <br />
+                  <Link onClick={() => scrollToSection("features")}>Keep scrolling to learn more.</Link>
                </Typography>
             </Stack>
          </Container>
