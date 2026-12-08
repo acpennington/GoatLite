@@ -2,7 +2,7 @@ import json
 import requests
 import boto3
 
-ytAPIkey = "AIzaSyDYBEr3kr_IMWbmCvFcewhaR4SS2LhdQSk"
+ytAPIkey = ""
 ytChannelId = "UCAwtbCBGU2XNr1dbCp8zYfA"
 ytMax = 50
 
